@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0f1419;
+  --surface: #182028;
+  --surface-2: #212c37;
+  --line: #2d3b49;
+  --fg: #eef3f7;
+  --muted: #9db0c1;
+  --primary: #4cc2ff;
+  --on-primary: #06202e;
+  --ok: #4ade80;
+  --warn: #fbbf24;
+  --bad: #f87171;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #f3f6f9;
+    --surface: #ffffff;
+    --surface-2: #e8eef4;
+    --line: #c9d5e1;
+    --fg: #14212d;
+    --muted: #4a6073;
+    --primary: #0b6fa8;
+    --on-primary: #ffffff;
+    --ok: #137a3a;
+    --warn: #8a5a00;
+    --bad: #b42318;
+  }
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+button {
+  touch-action: manipulation;
+}

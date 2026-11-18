@@ -1,0 +1,42 @@
+{
+  "currency": "MXN",
+  "categories": [
+    {
+      "id": "entradas",
+      "name": "Texto 1, categoría Entradas",
+      "station": "cocina",
+      "items": [
+        { "id": "entrada-1", "name": "Texto 2, platillo 1 (Entradas)", "description": "Texto 3, descripción platillo 1 (Entradas)", "price": 85, "available": true },
+        { "id": "entrada-2", "name": "Texto 2, platillo 2 (Entradas)", "description": "Texto 3, descripción platillo 2 (Entradas)", "price": 95, "available": true }
+      ]
+    },
+    {
+      "id": "platos",
+      "name": "Texto 1, categoría Platos fuertes",
+      "station": "cocina",
+      "items": [
+        { "id": "plato-1", "name": "Texto 2, platillo 1 (Platos fuertes)", "description": "Texto 3, descripción platillo 1 (Platos fuertes)", "price": 165, "available": true },
+        { "id": "plato-2", "name": "Texto 2, platillo 2 (Platos fuertes)", "description": "Texto 3, descripción platillo 2 (Platos fuertes)", "price": 185, "available": true },
+        { "id": "plato-3", "name": "Texto 2, platillo 3 (Platos fuertes)", "price": 210, "available": true }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "name": "Texto 1, categoría Bebidas",
+      "station": "barra",
+      "items": [
+        { "id": "bebida-1", "name": "Texto 2, bebida 1 (Bebidas)", "price": 35, "available": true },
+        { "id": "bebida-2", "name": "Texto 2, bebida 2 (Bebidas)", "price": 55, "available": true },
+        { "id": "bebida-3", "name": "Texto 2, bebida 3 (Bebidas)", "price": 70, "available": true }
+      ]
+    },
+    {
+      "id": "postres",
+      "name": "Texto 1, categoría Postres",
+      "station": "cocina",
+      "items": [
+        { "id": "postre-1", "name": "Texto 2, postre 1 (Postres)", "price": 75, "available": true }
+      ]
+    }
+  ]
+}

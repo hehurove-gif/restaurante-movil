@@ -1,0 +1,35 @@
+content:
+  - name: menu
+    label: Menú del restaurante
+    type: file
+    path: content/menu.json
+    format: json
+    fields:
+      - name: currency
+        label: Moneda (código de 3 letras, ej. MXN)
+        type: string
+        required: true
+      - name: categories
+        label: Categorías
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Identificador único (minúsculas y guiones, ej. platos-fuertes), type: string, required: true }
+          - { name: name, label: Texto 1 · Nombre de la categoría, type: string, required: true }
+          - name: station
+            label: ¿A qué pantalla llegan estos pedidos?
+            type: select
+            options:
+              values:
+                - { value: cocina, label: Cocina }
+                - { value: barra, label: Barra }
+          - name: items
+            label: Platillos
+            type: object
+            list: true
+            fields:
+              - { name: id, label: Identificador único (minúsculas y guiones, no repetir), type: string, required: true }
+              - { name: name, label: Texto 2 · Nombre del platillo, type: string, required: true }
+              - { name: description, label: Texto 3 · Descripción (opcional), type: text }
+              - { name: price, label: Precio en pesos (ej. 85 o 85.5), type: number, required: true }
+              - { name: available, label: Disponible (desmarca cuando se agote), type: boolean }
