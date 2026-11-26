@@ -39,4 +39,15 @@ export function Field({ label, children }: { label: string; children: ReactNode 
   );
 }
 
+export function Credit() {
+  return (
+    <footer className="py-4 text-center text-xs text-muted">
+      Developed by{' '}
+      <a href="https://hetor.hehurove.workers.dev/es" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+        Hetor
+      </a>
+    </footer>
+  );
+}
+
 export const inputClass = 'min-h-12 w-full rounded-xl border border-line bg-surface px-3 text-base text-fg outline-none focus:border-primary';

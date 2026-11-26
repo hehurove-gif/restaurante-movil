@@ -5,6 +5,7 @@ import { Tables } from '@/pages/Tables';
 import { Table } from '@/pages/Table';
 import { Kitchen } from '@/pages/Kitchen';
 import { Admin } from '@/pages/Admin';
+import { Credit } from '@/ui';
 
 function Shell() {
   const { user, booting, logout, online, pending, notice, clearNotice } = useApp();
@@ -48,6 +49,7 @@ function Shell() {
           <Route path="*" element={<Navigate to={home} replace />} />
         </Routes>
       </main>
+      <Credit />
     </div>
   );
 }

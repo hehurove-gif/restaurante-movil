@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { api, ApiError } from '@/lib/api';
 import { useApp } from '@/state';
-import { Button, Field, inputClass } from '@/ui';
+import { Button, Credit, Field, inputClass } from '@/ui';
 
 export function Login() {
   const { login, setup } = useApp();
@@ -46,6 +46,7 @@ export function Login() {
           {busy ? 'Entrando…' : needsSetup ? 'Crear administrador' : 'Entrar'}
         </Button>
       </form>
+      <Credit />
     </main>
   );
 }
