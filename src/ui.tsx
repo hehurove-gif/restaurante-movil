@@ -44,7 +44,7 @@ export function Credit() {
     <footer className="py-4 text-center text-xs text-muted">
       Developed by{' '}
       <a href="https://hetor.dev" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
-        hetor.dev
+        Hetor
       </a>
     </footer>
   );
