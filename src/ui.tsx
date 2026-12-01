@@ -43,8 +43,8 @@ export function Credit() {
   return (
     <footer className="py-4 text-center text-xs text-muted">
       Developed by{' '}
-      <a href="https://hetor.hehurove.workers.dev/es" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
-        Hetor
+      <a href="https://hetor.dev" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+        hetor.dev
       </a>
     </footer>
   );
